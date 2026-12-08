@@ -110,6 +110,15 @@ export const SERVICES: Service[] = [
   },
 ];
 
+export const TEAM_MEMBERS = [
+  {
+    name: "Tommy Richard",
+    role: "Permit & Engineering Coordinator",
+    image: "/images/tommy-richard.png",
+    focus: "Multi-discipline drawing coordination, city reviewer comment tracking, and commercial and residential plan submittals across the U.S.",
+  },
+];
+
 export const ROLES = [
   { title: "Project Manager", items: ["Oversees project coordination", "Manages project schedules", "Tracks deadlines and milestones", "Coordinates engineering departments", "Communicates with clients and contractors", "Monitors project progress"] },
   { title: "Construction Manager", items: ["Coordinates construction activities", "Oversees construction planning", "Coordinates subcontractors", "Tracks construction progress"] },
