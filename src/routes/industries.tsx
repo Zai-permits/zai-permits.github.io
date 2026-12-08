@@ -5,10 +5,8 @@ import heroImg from "@/assets/hero-building.jpg";
 import siteImg from "@/assets/construction-site.jpg";
 import resImg from "@/assets/residential.jpg";
 import teamImg from "@/assets/team-review.jpg";
-import plans from "@/assets/residential-plans.png.asset.json";
-import civil from "@/assets/civil-site-plan.png.asset.json";
 
-const imgs = [resImg, heroImg, siteImg, heroImg, heroImg, siteImg, resImg, plans.url, teamImg, siteImg, civil.url];
+const imgs = [resImg, heroImg, siteImg, heroImg, heroImg, siteImg, resImg, "/images/residential-plans.png", teamImg, siteImg, "/images/civil-site-plan.png"];
 
 export const Route = createFileRoute("/industries")({
   head: () => ({ meta: [

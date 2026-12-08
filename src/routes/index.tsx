@@ -7,7 +7,6 @@ import heroImg from "@/assets/hero-building.jpg";
 import teamImg from "@/assets/team-review.jpg";
 import siteImg from "@/assets/construction-site.jpg";
 import resImg from "@/assets/residential.jpg";
-import plans from "@/assets/residential-plans.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -110,7 +109,7 @@ function Home() {
           <Button asChild variant="navy" size="lg"><Link to="/portfolio">View Portfolio</Link></Button>
         </div>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {[[resImg, "Residential Properties"], [plans.url, "Architectural Drawings"], [siteImg, "Commercial Construction"]].map(([src, l]) => (
+          {[[resImg, "Residential Properties"], ["/images/residential-plans.png", "Architectural Drawings"], [siteImg, "Commercial Construction"]].map(([src, l]) => (
             <div key={l} className="group relative aspect-[4/5] overflow-hidden bg-card">
               <img src={src} alt={l} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
               <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/90 to-transparent" />

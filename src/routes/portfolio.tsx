@@ -3,22 +3,16 @@ import { createFileRoute } from "@tanstack/react-router";
 import { X } from "lucide-react";
 import { CtaBand, PageHero } from "@/components/site/Blocks";
 import heroImg from "@/assets/hero-building.jpg";
-import stix from "@/assets/pf-stix-1.jpg.asset.json";
-import frisco from "@/assets/pf-frisco-1.jpg.asset.json";
-import vas from "@/assets/pf-vas-04.jpg.asset.json";
-import markup from "@/assets/pf-vasconia-markup.png.asset.json";
-import bay from "@/assets/pf-bay-2.jpg.asset.json";
-import topo from "@/assets/pf-topo-1.jpg.asset.json";
 
 type Project = { img: string; cat: string; title: string; location: string; text: string };
 
 const projects: Project[] = [
-  { img: stix.url, cat: "Commercial Architecture", title: "Office Warehouse & Restaurant — Permit Drawings", location: "McKinney, Texas", text: "Architectural permit set including cover sheet, building code analysis, site plan, floor plans and details." },
-  { img: frisco.url, cat: "Concept Design Package", title: "The Stix Icehouse — Preliminary Plans", location: "Frisco, Texas", text: "Preliminary conceptual site and building layout package for a restaurant on Grand Avenue." },
-  { img: vas.url, cat: "Residential Permit Set", title: "Two-Story Residence — Permit Set", location: "Tampa, Florida", text: "Sealed residential set: foundation, wall layout, floor plans, elevations, electrical, truss and structural sheets." },
-  { img: markup.url, cat: "Plan Review & Corrections", title: "Residence — Plan Review Markup", location: "Tampa, Florida", text: "Redline review of floor plans to coordinate corrections before permit submittal." },
-  { img: bay.url, cat: "MEP / Electrical", title: "Freestanding Emergency Department — Electrical ASI", location: "Tampa, Florida", text: "Signed electrical site plan and schedule revisions for a healthcare facility." },
-  { img: topo.url, cat: "Civil & Survey", title: "Boundary & Topographic Survey", location: "W Bay View Ave", text: "Boundary, elevation and topographic survey supporting site design and permitting." },
+  { img: "/images/pf-stix-1.jpg", cat: "Commercial Architecture", title: "Office Warehouse & Restaurant — Permit Drawings", location: "McKinney, Texas", text: "Architectural permit set including cover sheet, building code analysis, site plan, floor plans and details." },
+  { img: "/images/pf-frisco-1.jpg", cat: "Concept Design Package", title: "The Stix Icehouse — Preliminary Plans", location: "Frisco, Texas", text: "Preliminary conceptual site and building layout package for a restaurant on Grand Avenue." },
+  { img: "/images/pf-vas-04.jpg", cat: "Residential Permit Set", title: "Two-Story Residence — Permit Set", location: "Tampa, Florida", text: "Sealed residential set: foundation, wall layout, floor plans, elevations, electrical, truss and structural sheets." },
+  { img: "/images/pf-vasconia-markup.png", cat: "Plan Review & Corrections", title: "Residence — Plan Review Markup", location: "Tampa, Florida", text: "Redline review of floor plans to coordinate corrections before permit submittal." },
+  { img: "/images/pf-bay-2.jpg", cat: "MEP / Electrical", title: "Freestanding Emergency Department — Electrical ASI", location: "Tampa, Florida", text: "Signed electrical site plan and schedule revisions for a healthcare facility." },
+  { img: "/images/pf-topo-1.jpg", cat: "Civil & Survey", title: "Boundary & Topographic Survey", location: "W Bay View Ave", text: "Boundary, elevation and topographic survey supporting site design and permitting." },
 ];
 
 export const Route = createFileRoute("/portfolio")({
