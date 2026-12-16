@@ -31,3 +31,4 @@ use the editor.
 
 ## Project rules
 - Site content (services, roles, testimonials, FAQ, contact) lives in src/lib/site.ts; service pages render from it via /services/$slug so new departments need no new route file.
+- Team profiles use the shared site content with optional focus text, so cards do not invent biographies when only a name and title are supplied.

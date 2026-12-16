@@ -110,12 +110,22 @@ export const SERVICES: Service[] = [
   },
 ];
 
-export const TEAM_MEMBERS = [
+export const TEAM_MEMBERS: { name: string; role: string; image: string; focus?: string }[] = [
+  {
+    name: "Abdulhakim",
+    role: "Founder & Consultant",
+    image: "/images/abdulhakim-founder.png",
+  },
   {
     name: "Tommy Richard",
     role: "Permit & Engineering Coordinator",
     image: "/images/tommy-richard.png",
     focus: "Multi-discipline drawing coordination, city reviewer comment tracking, and commercial and residential plan submittals across the U.S.",
+  },
+  {
+    name: "Richard Joseph, PE",
+    role: "Structural Engineer Consultant",
+    image: "/images/richard-joseph.png",
   },
 ];
 

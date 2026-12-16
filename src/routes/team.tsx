@@ -29,14 +29,14 @@ export const Route = createFileRoute("/team")({
       <PageHero eyebrow="Our Project Team" title="The people behind your project." text="A coordinated team covering project management, permitting and every engineering discipline." image={teamImg} />
       <section className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
         <SectionHead center eyebrow="Our Team" title="Expertise across every discipline" text="Each project is staffed with the right mix of coordinators and specialists for its scope." />
-        <div className="mt-14 flex justify-center">
+        <div className="mt-14 grid gap-6 md:grid-cols-3">
           {TEAM_MEMBERS.map((member) => (
-            <article key={member.name} className="w-full max-w-sm overflow-hidden rounded-lg bg-card shadow-elegant">
-              <img src={member.image} alt={`${member.name}, ${member.role}`} width={768} height={822} className="aspect-[4/3] w-full object-cover object-top" />
+            <article key={member.name} className="mx-auto w-full max-w-sm overflow-hidden rounded-lg bg-card shadow-elegant">
+              <img src={member.image} alt={`${member.name}, ${member.role}`} width={768} height={822} className="aspect-[3/4] w-full object-cover object-top" />
               <div className="p-8 text-center">
                 <h3 className="text-xl font-bold text-primary">{member.name}</h3>
                 <p className="mt-2 font-semibold text-primary">{member.role}</p>
-                <p className="mt-4 text-sm text-muted-foreground">{member.focus}</p>
+                {member.focus && <p className="mt-4 text-sm text-muted-foreground">{member.focus}</p>}
               </div>
             </article>
           ))}
