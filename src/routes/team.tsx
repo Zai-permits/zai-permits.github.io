@@ -29,14 +29,14 @@ export const Route = createFileRoute("/team")({
       <PageHero eyebrow="Our Project Team" title="The people behind your project." text="A coordinated team covering project management, permitting and every engineering discipline." image={teamImg} />
       <section className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
         <SectionHead center eyebrow="Our Team" title="Expertise across every discipline" text="Each project is staffed with the right mix of coordinators and specialists for its scope." />
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <div className="mx-auto mt-14 grid max-w-5xl gap-6 md:grid-cols-3">
           {TEAM_MEMBERS.map((member) => (
-            <article key={member.name} className="mx-auto w-full max-w-sm overflow-hidden rounded-lg bg-card shadow-elegant">
-              <img src={member.image} alt={`${member.name}, ${member.role}`} width={768} height={822} className="aspect-[3/4] w-full object-cover object-top" />
-              <div className="p-8 text-center">
+            <article key={member.name} data-testid="team-card" className="mx-auto flex h-full w-full max-w-sm flex-col overflow-hidden rounded-lg bg-card shadow-elegant">
+              <img src={member.image} alt={`${member.name}, ${member.role}`} width={800} height={1000} loading="lazy" className="aspect-[4/5] w-full object-cover" />
+              <div className="flex flex-1 flex-col p-6 text-center">
                 <h3 className="text-xl font-bold text-primary">{member.name}</h3>
-                <p className="mt-2 font-semibold text-primary">{member.role}</p>
-                {member.focus && <p className="mt-4 text-sm text-muted-foreground">{member.focus}</p>}
+                <p className="mt-2 min-h-12 font-semibold text-primary">{member.role}</p>
+                <p className="mt-3 min-h-24 text-sm leading-6 text-muted-foreground">{member.focus}</p>
               </div>
             </article>
           ))}

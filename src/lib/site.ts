@@ -110,22 +110,24 @@ export const SERVICES: Service[] = [
   },
 ];
 
-export const TEAM_MEMBERS: { name: string; role: string; image: string; focus?: string }[] = [
+export const TEAM_MEMBERS: { name: string; role: string; image: string; focus: string }[] = [
   {
     name: "Abdulhakim",
     role: "Founder & Consultant",
-    image: "/images/abdulhakim-founder.png",
+    image: "/images/abdulhakim-portrait.jpg",
+    focus: "Coordinates architectural, structural, civil and MEP drafting, permit corrections and resubmittals for residential and commercial projects.",
   },
   {
     name: "Tommy Richard",
     role: "Permit & Engineering Coordinator",
-    image: "/images/tommy-richard.png",
+    image: "/images/tommy-richard-portrait.jpg",
     focus: "Multi-discipline drawing coordination, city reviewer comment tracking, and commercial and residential plan submittals across the U.S.",
   },
   {
     name: "Richard Joseph, PE",
     role: "Structural Engineer Consultant",
-    image: "/images/richard-joseph.png",
+    image: "/images/richard-joseph-portrait.jpg",
+    focus: "Texas PE #156870, Structural. Provides structural review and sealed evaluation letters where required, subject to project confirmation.",
   },
 ];
 
